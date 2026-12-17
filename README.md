@@ -1,5 +1,19 @@
 # Know when to stop
 
+
+## Solution Related README:
+(1) This solution mainly tried to optimize two part: a. segmentation through neural network; b. adaptive acquisition based on bayesian probability fusion and Reinforcement Learning agent （Q-learning algorithm）.
+(2) Looking at the original images, I believe the segmentation tasks should not be that complicated, the issue when otsu doesn't work is potentially in some images there exists 3 peak instead of just 2, which means bimodal otsu will only segment the edge; to solve this, more elegant way potentially could be adaptive otsu method, however, it didn't occur to me at first, so I would suggest further trying on this method.
+(3）Using DINO can largely increase the performance in terms of MAE metrics; usinrg RL algorithm, doesn't improve the final MAE compared to using DINO alone, however, it does provide a balance between cost and entropy.
+(3) Due to the ambitious about getting a lot of things to be done, I used quite a mount of vibe coding, but with certain validation and code review. The ammount of vibe coding accepted based on the task, for example, segmentation (by calling UNET and DINO) are more than 90% vibe coded, as I believe this task is standard, requires less novelty here. But each steps, especially for which method or model to use, come from human thinking. 
+
+
+
+
+
+
+
+
 **Can an SEM workflow tell when a microstructure measurement is reliable—and when another image would help?**
 
 A challenge for [Microscopy Hackathon 3](https://kaliningroup.github.io/mic_hackathon_3/). Measure the **eutectic-carbide area fraction** in high-chromium cast iron, then decide whether to accept the measurement, request another recorded view, or abstain.
