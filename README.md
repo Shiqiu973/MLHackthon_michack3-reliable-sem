@@ -1,13 +1,15 @@
-# Know when to stop
+<img width="1648" height="912" alt="image" src="https://github.com/user-attachments/assets/4784e8e9-a959-46f6-b6b8-a0644497765b" /># Know when to stop
 
 
-## Solution Related README:
-(1) This solution mainly tried to optimize two part: a. segmentation through neural network; b. adaptive acquisition based on bayesian probability fusion and Reinforcement Learning agent （Q-learning algorithm）.
-(2) Looking at the original images, I believe the segmentation tasks should not be that complicated, the issue when otsu doesn't work is potentially in some images there exists 3 peak instead of just 2, which means bimodal otsu will only segment the edge; to solve this, more elegant way potentially could be adaptive otsu method, however, it didn't occur to me at first, so I would suggest further trying on this method.
-(3）Using DINO can largely increase the performance in terms of MAE metrics; usinrg RL algorithm, doesn't improve the final MAE compared to using DINO alone, however, it does provide a balance between cost and entropy.
-(3) Due to the ambitious about getting a lot of things to be done, I used quite a mount of vibe coding, but with certain validation and code review. The ammount of vibe coding accepted based on the task, for example, segmentation (by calling UNET and DINO) are more than 90% vibe coded, as I believe this task is standard, requires less novelty here. But each steps, especially for which method or model to use, come from human thinking. 
+## Solution-Related 
 
+(1) This solution mainly tries to optimize three parts: (a) segmentation through neural networks; (b) Bayesian probability fusion （3） adaptive acquisition based on a reinforcement learning agent (Q-learning algorithm).
 
+(2) Looking at the original images, I believe the segmentation task should not be that complicated. One potential reason why Otsu does not work is that, in some images, there are three intensity modals instead of just two, which means that binary Otsu may only segment the edges. To solve this, a more elegant way could potentially be an adaptive or multi-level Otsu method. However, this did not occur to me at first, so I would suggest further exploring this method.
+
+(3) Using DINO can substantially improve performance in terms of MAE. Using the RL algorithm does not improve the final overall MAE compared to using DINO alone; however, it does provide a balance between acquisition cost and predictive entropy.
+
+(4) Due to my ambition to get a lot of things done within a limited time, I used quite a large amount of vibe coding, but with code review and experimental validation. The amount of vibe coding I considered acceptable depended on the nature of the task. For example, more than 90% of the segmentation implementation (using U-Net and DINO) was vibe-coded, as I believe this is a relatively standard task that requires less novelty in this context. However, the reasoning behind each step, especially the decisions regarding which methods or models to use, came from my own thinking.
 
 
 
