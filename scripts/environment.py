@@ -137,12 +137,15 @@ def select_action_with_abstention(
     q_values,
     entropy_threshold=0.15
 ):
+
     acquisition_actions = [
         a for a in env.valid_actions()
         if a not in ("accept", "abstain")
+        and a in q_values
     ]
 
     if acquisition_actions:
+
         best_action = max(
             acquisition_actions,
             key=lambda a: q_values[a]
