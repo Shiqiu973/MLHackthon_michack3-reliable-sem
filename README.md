@@ -3,7 +3,7 @@
 
 ## Solution-Related 
 
-(1) This solution mainly tries to optimize three parts: (a) segmentation through neural networks; (b) Bayesian probability fusion （3） adaptive acquisition based on a reinforcement learning agent (Q-learning algorithm).
+(1) This solution mainly tries to optimize three parts: (a) segmentation through neural networks; (b) Bayesian probability fusion（3）adaptive acquisition based on a reinforcement learning agent (Q-learning algorithm).
 
 (2) Looking at the original images, I believe the segmentation task should not be that complicated. One potential reason why Otsu does not work is that, in some images, there are three intensity modals instead of just two, which means that binary Otsu may only segment the edges. To solve this, a more elegant way could potentially be an adaptive or multi-level Otsu method. However, this did not occur to me at first, so I would suggest further exploring this method.
 
@@ -11,7 +11,6 @@
 <img width="1190" height="390" alt="image" src="https://github.com/user-attachments/assets/db5fcac2-e475-4869-86cc-af4a28ec6fa5" />
 
 (4) Due to my ambition to get a lot of things done within a limited time, I used quite a large amount of vibe coding, but with code review and experimental validation. The amount of vibe coding I considered acceptable depended on the nature of the task. For example, more than 90% of the segmentation implementation (using U-Net and DINO) was vibe-coded, as I believe this is a relatively standard task that requires less novelty in this context. However, the reasoning behind each step, especially the decisions regarding which methods or models to use, came from my own thinking.
-
 
 
 
